@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+/* In v4.1, we define our theme variables directly in CSS */
+@theme {
+  --color-brand: #2563eb; /* Modern Blue */
+  --font-sans: "Inter", "system-ui", sans-serif;
+  
+  /* Customizing breakpoints if needed (Standard are sm, md, lg, xl) */
+  --breakpoint-xs: 480px;
+}
